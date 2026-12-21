@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.hwc.platform.mc262.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["ServerAccess", "RunLevelMixin", "PlayerDeathMixin", "InputMixin", "PortalMixin", "PortalIgnitionMixin", "EndPortalMixin", "PlayerDataMixin", "JoinGateMixin", "StatsAccess", "StorageFailureMixin", "SnapshotSaveMixin", "TotemInvitationMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

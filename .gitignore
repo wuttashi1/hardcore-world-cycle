@@ -1,0 +1,15 @@
+.gradle/
+build/
+.paper/
+.tools/
+.idea/
+*.iml
+logs/
+run/
+.env*
+libs/
+*.jar
+!gradle-wrapper.jar
+*.log
+/config/
+

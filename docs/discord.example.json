@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "guildId": "",
+  "statusChannelId": "123456789012345678",
+  "eventsChannelId": "123456789012345678",
+  "invitationsChannelId": "123456789012345678",
+  "topicChannelId": "123456789012345678",
+  "updateSeconds": 30
+}

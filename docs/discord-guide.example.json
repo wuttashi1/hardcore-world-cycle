@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "channelId": "123456789012345678",
+  "modpackUrl": "https://modrinth.com/share/EXAMPLE",
+  "serverAddress": "mc.example.org:25565"
+}
